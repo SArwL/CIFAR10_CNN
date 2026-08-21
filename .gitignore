@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# CIFAR-10 数据集（可自行下载，体积过大不入库）
+CIFAR10/
+data/
+data1/
+src/CNN_TEST/CIFAR10/
+
+# TensorBoard 日志
+log/
+
+# 训练好的模型 / 权重文件
+*.pth
